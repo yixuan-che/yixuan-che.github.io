@@ -9,6 +9,15 @@ import InfoLayout from "../layouts/InfoLayout.astro";
 const publications = [
     { 
      year: 2026, 
+     title: "Planar-Chiral d-Wave Altermagnetism",
+     authors: "Y. Li<sup>†</sup>, <b>Y. Che</b><sup>†</sup>, H. Lv<sup>*</sup>, X. Wu<sup>*</sup>, and J. Yang", 
+     journal: "arXiv Preprint", 
+     volume: "arXiv:2612.34905",
+     pages: "v1",
+     doi: "10.48550/arXiv.2612.34905" 
+    },
+    { 
+     year: 2026, 
      title: "Spin-Density-Driven Hybrid Spin Splitting in Collinear Compensated Magnets",
      authors: "P. Xu, <b>Y. Che</b>, Y. Li, H. Lv<sup>*</sup>, X. Wu<sup>*</sup>, and J. Yang", 
      journal: "arXiv Preprint", 
@@ -180,9 +189,9 @@ const years = [...new Set(publications.map(p => p.year))].sort((a, b) => b - a);
 ========================= */
 const googleScholarData = {
   totalPublications: total, // 自动从publications计算
-  totalCitations: 391,      // 请手动更新：你的总引用数
+  totalCitations: 394,      // 请手动更新：你的总引用数
   hIndex: 8,               // 请手动更新：你的H指数
-  lastUpdated: "Dec 16, 2026", // 请更新：最后更新时间
+  lastUpdated: "Dec 23, 2026", // 请更新：最后更新时间
   profileUrl: "https://scholar.google.com/citations?hl=zh-CN&user=P_GoPMoAAAAJ"
 };
 ---
